@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-19T14:49:22 IST" name="Default suite" finished-at="2026-06-19T14:50:53 IST" duration-ms="91438">
+    <groups>
+    </groups>
+    <test started-at="2026-06-19T14:49:22 IST" name="Default test" finished-at="2026-06-19T14:50:53 IST" duration-ms="91438">
+      <class name="Paramerization.Dataprovider">
+        <test-method is-config="true" signature="browsersetup()[pri:0, instance:Paramerization.Dataprovider@489115ef]" started-at="2026-06-19T14:49:22 IST" name="browsersetup" finished-at="2026-06-19T14:49:25 IST" duration-ms="3253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browsersetup -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:Paramerization.Dataprovider@489115ef]" started-at="2026-06-19T14:49:25 IST" name="LoginTest" data-provider="Dp" finished-at="2026-06-19T14:50:53 IST" duration-ms="87672" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Paramerization.Dataprovider@489115ef]" started-at="2026-06-19T14:50:53 IST" name="teardown" finished-at="2026-06-19T14:50:53 IST" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Paramerization.Dataprovider -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
